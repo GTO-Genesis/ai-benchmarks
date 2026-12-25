@@ -1,5 +1,13 @@
 # ai-benchmarks
-Methodology and benchmark results for all AI features used in GTO Genesis.
+Methodology and benchmark results for AI features used in [GTO Genesis](https://gtogenesis.com).
+
+## Solver Engine AI
+
+Solver Engine AI powers real-time custom flop solves in GTO Genesis.
+
+![Solver Engine AI - Flop Nash Distance by Release](solver-engine-ai/benchmarks/nash_distance_comparison.png)
+
+See [`solver-engine-ai/`](solver-engine-ai/) for more details.
 
 ## License
 
