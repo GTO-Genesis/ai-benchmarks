@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "source": "v2",
+  "spots": [
+    {
+      "id": 560,
+      "spot_id": "p1_6max_186",
+      "category": "6-Max 100bb",
+      "board": "Jd6d3h",
+      "file": "p1_6max_186.json",
+      "sha256": "7674d7c9edefbe12c2be6b3d8f1d98b9e17658c166ac8519f1ccda9f97a407f8",
+      "share_url": null,
+      "nd_mean_pct": 0.0761,
+      "num_flop_nodes": 44
+    },
+    {
+      "id": 115,
+      "spot_id": "p1_6max_116",
+      "category": "6-Max 200bb",
+      "board": "Ah5c2s",
+      "file": "p1_6max_116.json",
+      "sha256": "5e98b7fd1374d4bc0f45c098ca2011e116d8df4b3db7e6ee99e3f45a0072e3d0",
+      "share_url": null,
+      "nd_mean_pct": 0.1121,
+      "num_flop_nodes": 48
+    },
+    {
+      "id": 828,
+      "spot_id": "p3_hu_204",
+      "category": "Heads-Up 100bb",
+      "board": "Ac8c5s",
+      "file": "p3_hu_204.json",
+      "sha256": "e203e4f7d28637ef6c65a446779b88b3826fc3169b1a6d1f142a2eb6d18c73ac",
+      "share_url": null,
+      "nd_mean_pct": 0.0668,
+      "num_flop_nodes": 32
+    },
+    {
+      "id": 128,
+      "spot_id": "p2_8max_004",
+      "category": "8-Max 200bb",
+      "board": "Qd8c3d",
+      "file": "p2_8max_004.json",
+      "sha256": "633607debc1301f886c81f704e08214e3175a08d717efc8837478d7c6242e11f",
+      "share_url": null,
+      "nd_mean_pct": 0.0799,
+      "num_flop_nodes": 52
+    },
+    {
+      "id": 375,
+      "spot_id": "p4_stress_live_fish_001",
+      "category": "Stress: live_fish",
+      "board": "Ad9c6d",
+      "file": "p4_stress_live_fish_001.json",
+      "sha256": "b9533842e4a2ba1c4a1087155dd1822030b3252424e9fed941912fe308654e0f",
+      "share_url": null,
+      "nd_mean_pct": 0.0982,
+      "num_flop_nodes": 16
+    }
+  ]
+}

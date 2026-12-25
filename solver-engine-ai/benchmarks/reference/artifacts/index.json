@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "source": "reference",
+  "spots": [
+    {
+      "id": 560,
+      "spot_id": "p1_6max_186",
+      "category": "6-Max 100bb",
+      "board": "Jd6d3h",
+      "file": "p1_6max_186.json",
+      "sha256": "77a2e80ec71cbab85e258eda7b326bbef0edec2b383b01db628012a31a2766c1",
+      "share_url": null,
+      "num_flop_nodes": 44
+    },
+    {
+      "id": 115,
+      "spot_id": "p1_6max_116",
+      "category": "6-Max 200bb",
+      "board": "Ah5c2s",
+      "file": "p1_6max_116.json",
+      "sha256": "9a200b12c4da2686c9cbd77612435ca189512ef8114ddd6ac59b0e9ef8da93aa",
+      "share_url": null,
+      "num_flop_nodes": 48
+    },
+    {
+      "id": 828,
+      "spot_id": "p3_hu_204",
+      "category": "Heads-Up 100bb",
+      "board": "Ac8c5s",
+      "file": "p3_hu_204.json",
+      "sha256": "344bbc348ca571d7bd24732aec1f4b6ea48c5134bc4001ecdba9b4f92695434a",
+      "share_url": null,
+      "num_flop_nodes": 32
+    },
+    {
+      "id": 128,
+      "spot_id": "p2_8max_004",
+      "category": "8-Max 200bb",
+      "board": "Qd8c3d",
+      "file": "p2_8max_004.json",
+      "sha256": "9d770799134c9bf356294b700aeda4f6551d93252c0f623749f280c4624869d9",
+      "share_url": null,
+      "num_flop_nodes": 52
+    },
+    {
+      "id": 375,
+      "spot_id": "p4_stress_live_fish_001",
+      "category": "Stress: live_fish",
+      "board": "Ad9c6d",
+      "file": "p4_stress_live_fish_001.json",
+      "sha256": "61ada2b31c67bb74ad8898c91f6212fa937aa9f1ccbc87bf018423c3b9cc1d6d",
+      "share_url": null,
+      "num_flop_nodes": 16
+    }
+  ]
+}
