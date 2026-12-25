@@ -3,11 +3,11 @@ Methodology and benchmark results for AI features used in [GTO Genesis](https://
 
 ## Solver Engine AI
 
-Solver Engine AI powers real-time custom flop solves in GTO Genesis.
+Solver Engine AI powers real-time custom flop solves in GTO Genesis. All 1,000 spot definitions, per-spot results, and complete 1,000-spot flop strategy archives (for every release and the exact CFR reference) are published in [`solver-engine-ai/`](solver-engine-ai/) and [GitHub Releases](https://github.com/GTO-Genesis/ai-benchmarks/releases) for independent verification.
 
 ![Solver Engine AI - Flop Nash Distance by Release](solver-engine-ai/benchmarks/nash_distance_comparison.png)
 
-See [`solver-engine-ai/`](solver-engine-ai/) for more details.
+See [`solver-engine-ai/`](solver-engine-ai/) for methodology, per-release tables, and downloads.
 
 ## License
 
