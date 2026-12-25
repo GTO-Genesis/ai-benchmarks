@@ -57,5 +57,15 @@
       "nd_mean_pct": 0.0982,
       "num_flop_nodes": 16
     }
-  ]
+  ],
+  "full_archive": {
+    "release_tag": "solver-engine-v2",
+    "file": "strategies-v2.jsonl.gz",
+    "format": "jsonl.gz",
+    "num_spots": 1000,
+    "num_flop_nodes": 22744,
+    "bytes": 46592463,
+    "sha256": "d8090719b54b5b2c1a4e3ae3d2716719a4a3b8c8d402842d6a5bf8b035257eff",
+    "url": "https://github.com/GTO-Genesis/ai-benchmarks/releases/download/solver-engine-v2/strategies-v2.jsonl.gz"
+  }
 }

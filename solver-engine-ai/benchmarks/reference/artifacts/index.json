@@ -52,5 +52,15 @@
       "share_url": null,
       "num_flop_nodes": 16
     }
-  ]
+  ],
+  "full_archive": {
+    "release_tag": "solver-engine-reference",
+    "file": "strategies-reference.jsonl.gz",
+    "format": "jsonl.gz",
+    "num_spots": 1000,
+    "num_flop_nodes": 22744,
+    "bytes": 34709315,
+    "sha256": "1428558fa4ebc55ded68f636a4d7a9150d5c46cd8d0cc0734464bdf0581c83de",
+    "url": "https://github.com/GTO-Genesis/ai-benchmarks/releases/download/solver-engine-reference/strategies-reference.jsonl.gz"
+  }
 }

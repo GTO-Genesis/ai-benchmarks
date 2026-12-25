@@ -101,12 +101,25 @@ Because `rake_delta` can be either negative (when the locked strategy induces le
 
 Every spot in [`spots.json`](spots.json) includes the complete board, pot, effective stack, rake percentage and cap, full bet/raise/all-in tree (`tree_detail`), and exact starting ranges (169-class weights, or exact 4-character combo weights in `oop_range` / `ip_range` whenever combos vary within a hand class).
 
-To verify a spot independently in an external exact solver (such as PioSOLVER or GTO+):
+**Full 1,000-spot strategy archives:** In addition to the 5 featured spots stored uncompressed under `benchmarks/<version>/artifacts/`, the complete flop-only strategies for **all 1,000 spots** (for every model release and the exact `reference` baseline) are published as gzipped JSON Lines (`strategies-<version>.jsonl.gz`, ~50 MB each) on [GitHub Releases](https://github.com/GTO-Genesis/ai-benchmarks/releases), with exact download URLs and SHA-256 checksums recorded in `benchmarks/<version>/artifacts/index.json` (`full_archive`) and linked from the top-level [`README.md`](../README.md). Each line uses the exact same JSON schema as the featured spot files, plus a 0-based integer `id` (`0..999`) matching `spots.json` and `results.csv`:
+
+```python
+import gzip, json
+
+with gzip.open("strategies-v2.jsonl.gz", "rt", encoding="utf-8") as f:
+    for line in f:
+        art = json.loads(line)
+        if art["id"] == 560:  # or art["spot_id"] == "p1_6max_186"
+            print(art["spot_id"], art["summary"], len(art["nodes"]))
+            break
+```
+
+To verify any spot independently in an external exact solver (such as PioSOLVER or GTO+):
 1. Load the spot's board, pot, effective stack, rake (`min(rake_pct / 100 * final_pot, rake_cap)` applied on flop-and-later pots including flop folds), starting ranges, and `tree_detail` from [`spots.json`](spots.json) using the tree rules in Section 3 (unconditional `allin`, `ai_commit` pruning/snapping, pot-relative raises).
-2. Solve the spot to get independent exact reference EVs and compare against `benchmarks/reference/artifacts/<spot_id>.json` (for the 5 featured spots) or `ref_ev_oop` / `ref_ev_ip` in `benchmarks/<version>/results.csv`.
-3. Node-lock OOP's (and separately IP's) flop decision nodes to the strategies published in `benchmarks/<version>/artifacts/<spot_id>.json` and re-solve to verify the locked EVs and Nash Distance directly.
+2. Solve the spot to get independent exact reference EVs and compare against `benchmarks/reference/artifacts/<spot_id>.json` (or `strategies-reference.jsonl.gz` for all 1,000 spots) and `ref_ev_oop` / `ref_ev_ip` in `benchmarks/<version>/results.csv`.
+3. Node-lock OOP's (and separately IP's) flop decision nodes to the strategies published in `benchmarks/<version>/artifacts/<spot_id>.json` (or `strategies-<version>.jsonl.gz` for all 1,000 spots) and re-solve to verify the locked EVs and Nash Distance directly.
 
 **Artifact field notes:**
-- In model release artifacts (`benchmarks/<version>/artifacts/<spot_id>.json`), `summary.oop_ev` and `summary.ip_ev` are the AI flop solve's own reported EVs (not `ref_ev` or `lock_ev`, which are recorded in `results.csv`).
+- In model release artifacts (`benchmarks/<version>/artifacts/<spot_id>.json` and `strategies-<version>.jsonl.gz`), `summary.oop_ev` and `summary.ip_ev` are the AI flop solve's own reported EVs (not `ref_ev` or `lock_ev`, which are recorded in `results.csv`).
 - Each node's `pot` field records the matched pot before the most recent unmatched bet.
 - Nodes with `0.0` reach probability for the acting player are exported with `combos: {}` and `0.0` `aggregate_freqs`, and do not affect node-locked EV.
