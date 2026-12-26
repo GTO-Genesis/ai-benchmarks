@@ -2,7 +2,7 @@
 
 This folder verifies that **GTO Genesis CFR** (the exact CFR referee used to grade all 1,000 spots in [`benchmarks/`](../benchmarks/)) matches **PioSOLVER 3 Pro (`v3.12.2.1`)** on both unconstrained reference EVs and node-locked flop exploitability (Nash Distance). Every PioSOLVER solve reconstructs the exact board, pot, stack, rake (including flop-fold raking), starting ranges, and full flop/turn/river betting tree from [`methodology/spots.json`](../methodology/spots.json) (auto-scaled to integer chips `< 65535`), solved to `<= 0.02%` dEV (`1,500`-step cap with `v4` floor plateau stop) for reference solves and `<= 0.05%` dEV (`1,200`-step cap, `set_isomorphism 0 0`) for node-locked solves.
 
-Currently includes **17** reference solves and **17** locked spots × 3 releases (**119** PioSOLVER solves total; full per-solve data in [`pio_verification_results.csv`](pio_verification_results.csv)); more spots will be added as they finish solving.
+Currently includes **34** reference solves and **34** locked spots × 3 releases (**238** PioSOLVER solves total; full per-solve data in [`pio_verification_results.csv`](pio_verification_results.csv)); more spots will be added as they finish solving.
 
 ## 1. EV Parity (OOP & IP)
 
@@ -20,10 +20,10 @@ Every point compares the node-locked flop exploitability (`(ref_ev - locked_ev) 
 
 | Check | Side | Points | R² (vs y = x) | Mean Bias (% pot) | MAE (% pot) | Max Abs Diff (% pot) |
 |---|---|---:|---:|---:|---:|---:|
-| EV Parity (`Ref` + locked) | OOP | 68 | 1.000000 | -0.0005% | 0.0033% | 0.0080% |
-| EV Parity (`Ref` + locked) | IP | 68 | 0.999999 | +0.0046% | 0.0069% | 0.0520% |
-| Nash Distance (`v1`/`v1.1`/`v2`) | OOP | 51 | 0.999516 | -0.0003% | 0.0024% | 0.0134% |
-| Nash Distance (`v1`/`v1.1`/`v2`) | IP | 51 | 0.978243 | -0.0022% | 0.0056% | 0.0274% |
+| EV Parity (`Ref` + locked) | OOP | 136 | 1.000000 | -0.0003% | 0.0027% | 0.0080% |
+| EV Parity (`Ref` + locked) | IP | 136 | 1.000000 | +0.0013% | 0.0048% | 0.0520% |
+| Nash Distance (`v1`/`v1.1`/`v2`) | OOP | 102 | 0.999311 | +0.0000% | 0.0023% | 0.0134% |
+| Nash Distance (`v1`/`v1.1`/`v2`) | IP | 102 | 0.989519 | -0.0005% | 0.0040% | 0.0274% |
 
 ## Run Any Solve Yourself
 
