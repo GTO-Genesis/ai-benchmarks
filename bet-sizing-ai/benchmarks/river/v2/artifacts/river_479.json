@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "source": "v2",
+  "spot_id": "river_479",
+  "street": "river",
+  "panel": "panel1_6max",
+  "sub_bucket": "4bp",
+  "board": "Qc7c3d7h3s",
+  "pot": 69.72,
+  "stacks": {
+    "oop": 47.71,
+    "ip": 65.14
+  },
+  "last_bet": 17.43,
+  "raise_count": 1,
+  "actor": "ip",
+  "rake_pct": 1.0,
+  "rake_cap": 1.375,
+  "menu_type": "precision",
+  "menu_sizes": [
+    17,
+    21,
+    29,
+    31,
+    32,
+    33,
+    39,
+    40,
+    44
+  ],
+  "reference_ev_hero": 23.076938,
+  "exact_size_evs": [
+    {
+      "size": 17,
+      "ev_hero": 24.275393,
+      "gain_vs_ref_pct": 1.3752
+    },
+    {
+      "size": 21,
+      "ev_hero": 24.657,
+      "gain_vs_ref_pct": 1.813
+    },
+    {
+      "size": 29,
+      "ev_hero": 25.311,
+      "gain_vs_ref_pct": 2.5635
+    },
+    {
+      "size": 31,
+      "ev_hero": 25.453769,
+      "gain_vs_ref_pct": 2.7273
+    },
+    {
+      "size": 32,
+      "ev_hero": 25.524201,
+      "gain_vs_ref_pct": 2.8081
+    },
+    {
+      "size": 33,
+      "ev_hero": 25.589,
+      "gain_vs_ref_pct": 2.8825
+    },
+    {
+      "size": 39,
+      "ev_hero": 25.962871,
+      "gain_vs_ref_pct": 3.3115
+    },
+    {
+      "size": 40,
+      "ev_hero": 26.02,
+      "gain_vs_ref_pct": 3.377
+    },
+    {
+      "size": 44,
+      "ev_hero": 26.23448,
+      "gain_vs_ref_pct": 3.6231
+    },
+    {
+      "size": "allin",
+      "ev_hero": 26.319458,
+      "gain_vs_ref_pct": 3.7206
+    }
+  ],
+  "best_true_size": "allin",
+  "menu_spread_pct": 2.345456,
+  "suggested_size": "allin",
+  "ev_lost_pct": 0.0,
+  "exact_best_size": true
+}

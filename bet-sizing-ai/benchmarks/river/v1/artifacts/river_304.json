@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "source": "v1",
+  "spot_id": "river_304",
+  "street": "river",
+  "panel": "panel2_8max",
+  "sub_bucket": "3bp",
+  "board": "Jh7h2h7d8s",
+  "pot": 78.85,
+  "stacks": {
+    "oop": 163.825,
+    "ip": 124.4
+  },
+  "last_bet": 39.425,
+  "raise_count": 1,
+  "actor": "oop",
+  "rake_pct": 0.0,
+  "rake_cap": 0.0,
+  "menu_type": "clean",
+  "menu_sizes": [
+    33,
+    50,
+    66,
+    75
+  ],
+  "reference_ev_hero": 50.70704,
+  "exact_size_evs": [
+    {
+      "size": 33,
+      "ev_hero": 55.905,
+      "gain_vs_ref_pct": 4.3948
+    },
+    {
+      "size": 50,
+      "ev_hero": 57.078,
+      "gain_vs_ref_pct": 5.3866
+    },
+    {
+      "size": 66,
+      "ev_hero": 57.665284,
+      "gain_vs_ref_pct": 5.8831
+    },
+    {
+      "size": 75,
+      "ev_hero": 57.866,
+      "gain_vs_ref_pct": 6.0528
+    },
+    {
+      "size": "allin",
+      "ev_hero": 57.934,
+      "gain_vs_ref_pct": 6.1103
+    }
+  ],
+  "best_true_size": "allin",
+  "menu_spread_pct": 1.715494,
+  "suggested_size": "allin",
+  "ev_lost_pct": 0.0,
+  "exact_best_size": true
+}

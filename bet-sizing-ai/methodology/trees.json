@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "benchmark": "bet-sizing-v1",
+  "description": "Static SPR-keyed continuation tree profiles used for exact CFR ground-truth evaluation. Profile selection uses hero_spr = min(hero_stack, villain_stack + last_bet) / (pot + last_bet). Root hero actions are pinned to either the reference action (check or fold/call) or the reference action plus one candidate size. later_street_* sizes apply only to Turn and River continuations of Flop spots; on Turn spots, River continuations use the same current_street_* profile sizes.",
+  "spr_thresholds": [
+    3.0,
+    8.0
+  ],
+  "flop_later_street_allin_commit_threshold": 0.75,
+  "profiles": {
+    "shallow": {
+      "current_street_bet_pct": [
+        10,
+        25,
+        50,
+        100
+      ],
+      "current_street_raise_pct": [
+        50
+      ],
+      "current_street_reraise_pct": [
+        50
+      ],
+      "later_street_bet_pct": [
+        50,
+        100
+      ],
+      "later_street_raise_pct": [
+        50
+      ],
+      "later_street_reraise_pct": [
+        50
+      ]
+    },
+    "mid": {
+      "current_street_bet_pct": [
+        25,
+        50,
+        75,
+        125
+      ],
+      "current_street_raise_pct": [
+        75
+      ],
+      "current_street_reraise_pct": [
+        75
+      ],
+      "later_street_bet_pct": [
+        50,
+        100
+      ],
+      "later_street_raise_pct": [
+        75
+      ],
+      "later_street_reraise_pct": [
+        75
+      ]
+    },
+    "deep": {
+      "current_street_bet_pct": [
+        33,
+        75,
+        150,
+        300
+      ],
+      "current_street_raise_pct": [
+        100
+      ],
+      "current_street_reraise_pct": [
+        100
+      ],
+      "later_street_bet_pct": [
+        50,
+        100
+      ],
+      "later_street_raise_pct": [
+        100
+      ],
+      "later_street_reraise_pct": [
+        100
+      ]
+    }
+  }
+}

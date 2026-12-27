@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "street": "flop",
+  "source": "v1",
+  "spots": [
+    {
+      "spot_id": "flop_367",
+      "category": "6-Max 100bb",
+      "board": "Ks2c2s",
+      "node_type": "f_oop",
+      "menu_type": "precision",
+      "file": "flop_367.json",
+      "sha256": "00ab3a52a012f32301046ed5ef5c9114f19c3c1d3ab24fb559ef042bee00bb38",
+      "ev_lost_pct": 0.355868,
+      "pick_size": 58,
+      "best_true_size": 129
+    },
+    {
+      "spot_id": "flop_331",
+      "category": "6-Max 200bb",
+      "board": "Jc6d4d",
+      "node_type": "u_oop",
+      "menu_type": "precision",
+      "file": "flop_331.json",
+      "sha256": "f27d7359c12e42317d1e577c75cde411d8e122f2ad8fb7844f66ef5b539ab6fa",
+      "ev_lost_pct": 0.249046,
+      "pick_size": 81,
+      "best_true_size": 46
+    },
+    {
+      "spot_id": "flop_308",
+      "category": "8-Max Straddle",
+      "board": "Ah7h2h",
+      "node_type": "u_ip",
+      "menu_type": "precision",
+      "file": "flop_308.json",
+      "sha256": "7262c160ca89e8bfd8681384d74ab106710b9b5fb7a74c2e5e3d21e26c159253",
+      "ev_lost_pct": 0.012611,
+      "pick_size": 30,
+      "best_true_size": 32
+    },
+    {
+      "spot_id": "flop_289",
+      "category": "Heads-Up 100bb",
+      "board": "Kh9s2h",
+      "node_type": "u_oop",
+      "menu_type": "clean",
+      "file": "flop_289.json",
+      "sha256": "ab99699f4e1968444291606cc0edb231048538be51acf11dadf2d33ffc464913",
+      "ev_lost_pct": 0.201965,
+      "pick_size": 50,
+      "best_true_size": 100
+    },
+    {
+      "spot_id": "flop_220",
+      "category": "Stress",
+      "board": "8d6d3h",
+      "node_type": "u_oop",
+      "menu_type": "clean",
+      "file": "flop_220.json",
+      "sha256": "a8364b599b41b840da957407f6ea85c140422fd9b6f3793b38908ed66083673f",
+      "ev_lost_pct": 0.282562,
+      "pick_size": 150,
+      "best_true_size": 50
+    }
+  ]
+}

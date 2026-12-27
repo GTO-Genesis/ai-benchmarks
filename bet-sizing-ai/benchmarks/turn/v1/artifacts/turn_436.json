@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "source": "v1",
+  "spot_id": "turn_436",
+  "street": "turn",
+  "panel": "panel2_8max",
+  "sub_bucket": "4bp",
+  "board": "AsQc7c9h",
+  "pot": 187.58,
+  "stacks": {
+    "oop": 112.21,
+    "ip": 112.21
+  },
+  "last_bet": 0.0,
+  "raise_count": 0,
+  "actor": "ip",
+  "rake_pct": 5.0,
+  "rake_cap": 1.0,
+  "menu_type": "clean",
+  "menu_sizes": [
+    20,
+    33,
+    50
+  ],
+  "reference_ev_hero": 128.311,
+  "exact_size_evs": [
+    {
+      "size": 20,
+      "ev_hero": 130.63,
+      "gain_vs_ref_pct": 1.2363
+    },
+    {
+      "size": 33,
+      "ev_hero": 129.534,
+      "gain_vs_ref_pct": 0.652
+    },
+    {
+      "size": 50,
+      "ev_hero": 128.642,
+      "gain_vs_ref_pct": 0.1765
+    },
+    {
+      "size": "allin",
+      "ev_hero": 128.641,
+      "gain_vs_ref_pct": 0.1759
+    }
+  ],
+  "best_true_size": 20,
+  "menu_spread_pct": 1.060348,
+  "suggested_size": 20,
+  "ev_lost_pct": 0.0,
+  "exact_best_size": true
+}

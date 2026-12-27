@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "benchmark": "bet-sizing-v1",
+  "seed": 20261225,
+  "streets": {
+    "flop": {
+      "file": "spots_flop.json",
+      "num_spots": 500,
+      "sha256": "b96c00418991790223826a43aae6f358d15d7f96bf1e3c37b50490f131d7e1dd"
+    },
+    "turn": {
+      "file": "spots_turn.json",
+      "num_spots": 500,
+      "sha256": "3f1386163c24f3287fe318d9f61cbb32fd88d4335889c5b8034f8e50b4a23e2d"
+    },
+    "river": {
+      "file": "spots_river.json",
+      "num_spots": 500,
+      "sha256": "0e94761badf97cdf649e05e5dc4a948d8998fd16a749e588b7908f5f6bbd92e5"
+    }
+  }
+}

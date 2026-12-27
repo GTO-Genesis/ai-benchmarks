@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "source": "v2",
+  "spot_id": "river_469",
+  "street": "river",
+  "panel": "panel3_hu",
+  "sub_bucket": "4bp",
+  "board": "Qh7h4c9hQd",
+  "pot": 42.0,
+  "stacks": {
+    "oop": 79.0,
+    "ip": 79.0
+  },
+  "last_bet": 0.0,
+  "raise_count": 0,
+  "actor": "ip",
+  "rake_pct": 0.0,
+  "rake_cap": 0.0,
+  "menu_type": "precision",
+  "menu_sizes": [
+    26,
+    40,
+    45,
+    58,
+    69,
+    89,
+    105,
+    171,
+    186
+  ],
+  "reference_ev_hero": 18.784927,
+  "exact_size_evs": [
+    {
+      "size": 26,
+      "ev_hero": 20.055053,
+      "gain_vs_ref_pct": 3.0241
+    },
+    {
+      "size": 40,
+      "ev_hero": 20.454024,
+      "gain_vs_ref_pct": 3.974
+    },
+    {
+      "size": 45,
+      "ev_hero": 20.56,
+      "gain_vs_ref_pct": 4.2264
+    },
+    {
+      "size": 58,
+      "ev_hero": 20.738106,
+      "gain_vs_ref_pct": 4.6504
+    },
+    {
+      "size": 69,
+      "ev_hero": 20.805924,
+      "gain_vs_ref_pct": 4.8119
+    },
+    {
+      "size": 89,
+      "ev_hero": 20.825344,
+      "gain_vs_ref_pct": 4.8581
+    },
+    {
+      "size": 105,
+      "ev_hero": 20.801823,
+      "gain_vs_ref_pct": 4.8021
+    },
+    {
+      "size": 171,
+      "ev_hero": 20.705,
+      "gain_vs_ref_pct": 4.5716
+    },
+    {
+      "size": 186,
+      "ev_hero": 20.686014,
+      "gain_vs_ref_pct": 4.5264
+    },
+    {
+      "size": "allin",
+      "ev_hero": 20.677998,
+      "gain_vs_ref_pct": 4.5073
+    }
+  ],
+  "best_true_size": 89,
+  "menu_spread_pct": 1.834026,
+  "suggested_size": 89,
+  "ev_lost_pct": 0.0,
+  "exact_best_size": true
+}

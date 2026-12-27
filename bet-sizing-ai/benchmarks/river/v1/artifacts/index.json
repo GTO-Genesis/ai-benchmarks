@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "street": "river",
+  "source": "v1",
+  "spots": [
+    {
+      "spot_id": "river_479",
+      "category": "6-Max 100bb",
+      "board": "Qc7c3d7h3s",
+      "node_type": "f_ip",
+      "menu_type": "precision",
+      "file": "river_479.json",
+      "sha256": "485bae9daf55b4c538e8496c01436913347e7ad9f34fe5ee71450a3c6579d13e",
+      "ev_lost_pct": 0.0,
+      "pick_size": "allin",
+      "best_true_size": "allin"
+    },
+    {
+      "spot_id": "river_025",
+      "category": "6-Max 200bb",
+      "board": "QcQd7h7s8d",
+      "node_type": "f_oop",
+      "menu_type": "clean",
+      "file": "river_025.json",
+      "sha256": "a199d3bd4fdd6dc914200b1ed54f8ed4a8f578f71d8cfb04b547401c240dce96",
+      "ev_lost_pct": 0.0,
+      "pick_size": 66,
+      "best_true_size": 66
+    },
+    {
+      "spot_id": "river_304",
+      "category": "8-Max Straddle",
+      "board": "Jh7h2h7d8s",
+      "node_type": "f_oop",
+      "menu_type": "clean",
+      "file": "river_304.json",
+      "sha256": "02534114c9bb162f70ba566f14afa75a5623af04fe5dfdc1c34eabe4b1eea704",
+      "ev_lost_pct": 0.0,
+      "pick_size": "allin",
+      "best_true_size": "allin"
+    },
+    {
+      "spot_id": "river_469",
+      "category": "Heads-Up 100bb",
+      "board": "Qh7h4c9hQd",
+      "node_type": "u_ip",
+      "menu_type": "precision",
+      "file": "river_469.json",
+      "sha256": "df689c6898ace28be970e4a260a099c38e0b7bfe1efb08f00873df59d66675f7",
+      "ev_lost_pct": 0.0,
+      "pick_size": 89,
+      "best_true_size": 89
+    },
+    {
+      "spot_id": "river_100",
+      "category": "Stress",
+      "board": "7s6d3d7h6s",
+      "node_type": "f_oop",
+      "menu_type": "clean",
+      "file": "river_100.json",
+      "sha256": "5c131148f9c0a22bd07a794a96f415ead6849de8cb0fdc2f1cb2a563c8fd2c07",
+      "ev_lost_pct": 0.0,
+      "pick_size": "allin",
+      "best_true_size": "allin"
+    }
+  ]
+}

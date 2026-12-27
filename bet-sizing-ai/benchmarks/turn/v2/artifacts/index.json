@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "street": "turn",
+  "source": "v2",
+  "spots": [
+    {
+      "spot_id": "turn_081",
+      "category": "6-Max 100bb",
+      "board": "AhQhTcTs",
+      "node_type": "facing_raise",
+      "menu_type": "precision",
+      "file": "turn_081.json",
+      "sha256": "004e2484edd53135b05d786f969c4770943a89b6c31cf5c36f34e02ffaa0432a",
+      "ev_lost_pct": 0.041729,
+      "pick_size": 49,
+      "best_true_size": 64
+    },
+    {
+      "spot_id": "turn_237",
+      "category": "6-Max 200bb",
+      "board": "6h5d5sJh",
+      "node_type": "u_oop",
+      "menu_type": "precision",
+      "file": "turn_237.json",
+      "sha256": "6b7b7879095414e647acd3116098e7ef1f3f37b8dcc4f7e370c4f2ec1b492f8c",
+      "ev_lost_pct": 0.0,
+      "pick_size": 15,
+      "best_true_size": 15
+    },
+    {
+      "spot_id": "turn_436",
+      "category": "8-Max Straddle",
+      "board": "AsQc7c9h",
+      "node_type": "u_ip",
+      "menu_type": "clean",
+      "file": "turn_436.json",
+      "sha256": "2aa7a755035239610755352462004ab87ef3fa106bb5e53e9677d1aa02750b34",
+      "ev_lost_pct": 0.0,
+      "pick_size": 20,
+      "best_true_size": 20
+    },
+    {
+      "spot_id": "turn_421",
+      "category": "Heads-Up 100bb",
+      "board": "Qs9h2c3h",
+      "node_type": "facing_raise",
+      "menu_type": "clean",
+      "file": "turn_421.json",
+      "sha256": "1ac6dcedabd78c0ff7d56672ec636b22b5bf37c431a2f321f8469a4ab24398f9",
+      "ev_lost_pct": 0.054802,
+      "pick_size": 100,
+      "best_true_size": 125
+    },
+    {
+      "spot_id": "turn_164",
+      "category": "Stress",
+      "board": "Jc9c3c8s",
+      "node_type": "f_ip",
+      "menu_type": "precision",
+      "file": "turn_164.json",
+      "sha256": "66b59823e6887e68b8987b8ada18ef495d823aa0ada1bb1bab4d5547baea980e",
+      "ev_lost_pct": 0.119548,
+      "pick_size": 34,
+      "best_true_size": 26
+    }
+  ]
+}
