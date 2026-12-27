@@ -17,7 +17,7 @@ Bet Sizing AI suggests optimal bet and raise sizes on Flop, Turn, and River in G
 
 The same exact CFR engine verified against PioSOLVER in [`solver-engine-ai/verification/`](solver-engine-ai/verification/) is used to grade Bet Sizing AI. We also include a single-size vs. multi-size tree study, a convergence audit, and scripts so you can reproduce any spot yourself.
 
-<img src="bet-sizing-ai/benchmarks/flop/ev_loss_comparison.png" alt="Bet Sizing AI - Flop EV Loss Comparison (v1 vs. v2)" width="720">
+<img src="bet-sizing-ai/benchmarks/flop/ev_loss_breakdown_comparison.png" alt="Bet Sizing AI - Flop EV Loss Breakdown (v1 vs. v2)" width="720">
 
 See [`bet-sizing-ai/`](bet-sizing-ai/) for Flop, Turn, and River plots, methodology, per-release tables, and verification scripts.
 

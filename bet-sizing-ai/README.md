@@ -4,26 +4,44 @@ Bet Sizing AI suggests optimal bet and raise sizes on Flop, Turn, and River in [
 
 Every release is evaluated on the same frozen, 100%-published 1,500-spot benchmark suite ([methodology](methodology/README.md), [manifest](methodology/spots_manifest.json)) using **EV Lost (% of pot)**: assuming a single-size-only strategy, how much EV a player gives up by using the AI-suggested size instead of the exact-CFR optimal single size from the legal sizing menu (lower is better).
 
-Across all three streets, `v2` cuts mean EV loss by **24% to 63%** compared to `v1` and shifts the error distribution tightly toward `0.00%` of pot (click any chart to view full size):
+Across all three streets, `v2` cuts mean EV loss by **24% to 63%** compared to `v1`, improving accuracy consistently across all four formats (`6-Max Cash`, `8-Max Straddle`, `HU Cash`, `Stress`) and every decision type (`Unopened Bet`, `Facing Bet`, `Facing Raise`):
 
-| Flop (`0.0339%` → `0.0172%`) | Turn (`0.0577%` → `0.0211%`) | River (`0.0259%` → `0.0198%`) |
-| :---: | :---: | :---: |
-| <img src="benchmarks/flop/ev_loss_comparison.png" alt="Flop EV Loss Comparison (v1 vs. v2)" width="270"> | <img src="benchmarks/turn/ev_loss_comparison.png" alt="Turn EV Loss Comparison (v1 vs. v2)" width="270"> | <img src="benchmarks/river/ev_loss_comparison.png" alt="River EV Loss Comparison (v1 vs. v2)" width="270"> |
+![Flop EV Loss Breakdown Comparison (v1 vs. v2)](benchmarks/flop/ev_loss_breakdown_comparison.png)
+
+![Turn EV Loss Breakdown Comparison (v1 vs. v2)](benchmarks/turn/ev_loss_breakdown_comparison.png)
+
+![River EV Loss Breakdown Comparison (v1 vs. v2)](benchmarks/river/ev_loss_breakdown_comparison.png)
 
 ## Release Summary
 
-| Street | Release | Date | Mean EV Lost | Median | P95 | <0.1% Pot | <0.2% Pot | Exact Best | Plot | Breakdown |
-|---|---|---|---:|---:|---:|---:|---:|---:|---|---|
-| **Flop** | [`v2`](benchmarks/flop/v2/) | Nov. 23rd, 2026 | 0.0172% | 0.0000% | 0.0791% | 95.6% | 98.0% | 80.2% | [Open](benchmarks/flop/v2/ev_loss.png) | [Open](benchmarks/flop/v2/ev_loss_breakdown.png) |
-| **Flop** | [`v1`](benchmarks/flop/v1/) | Nov. 14th, 2026 | 0.0339% | 0.0001% | 0.2021% | 90.4% | 94.8% | 71.6% | [Open](benchmarks/flop/v1/ev_loss.png) | [Open](benchmarks/flop/v1/ev_loss_breakdown.png) |
-| **Turn** | [`v2`](benchmarks/turn/v2/) | Nov. 23rd, 2026 | 0.0211% | 0.0000% | 0.1144% | 93.6% | 98.4% | 69.4% | [Open](benchmarks/turn/v2/ev_loss.png) | [Open](benchmarks/turn/v2/ev_loss_breakdown.png) |
-| **Turn** | [`v1`](benchmarks/turn/v1/) | Nov. 14th, 2026 | 0.0577% | 0.0071% | 0.2763% | 84.0% | 92.8% | 52.4% | [Open](benchmarks/turn/v1/ev_loss.png) | [Open](benchmarks/turn/v1/ev_loss_breakdown.png) |
-| **River** | [`v2`](benchmarks/river/v2/) | Nov. 18th, 2026 | 0.0198% | 0.0000% | 0.1076% | 94.8% | 97.4% | 76.4% | [Open](benchmarks/river/v2/ev_loss.png) | [Open](benchmarks/river/v2/ev_loss_breakdown.png) |
-| **River** | [`v1`](benchmarks/river/v1/) | Nov. 14th, 2026 | 0.0259% | 0.0000% | 0.1542% | 92.2% | 97.4% | 72.2% | [Open](benchmarks/river/v1/ev_loss.png) | [Open](benchmarks/river/v1/ev_loss_breakdown.png) |
+### Flop
 
-The panel and spot breakdown confirms that `v2` improves accuracy consistently across all four formats (`6-Max Cash`, `8-Max Straddle`, `HU Cash`, `Stress`) and every decision type (`Unopened Bet`, `Facing Bet`, `Facing Raise`). Shown below for Flop (see also [Turn Breakdown](benchmarks/turn/ev_loss_breakdown_comparison.png) and [River Breakdown](benchmarks/river/ev_loss_breakdown_comparison.png)):
+| Release | Date | Mean EV Lost | Median | P95 | Plot | Breakdown |
+|---|---|---:|---:|---:|---|---|
+| [`v2`](benchmarks/flop/v2/) | Nov. 23rd, 2026 | 0.0172% | 0.0000% | 0.0791% | [Open](benchmarks/flop/v2/ev_loss.png) | [Open](benchmarks/flop/v2/ev_loss_breakdown.png) |
+| [`v1`](benchmarks/flop/v1/) | Nov. 14th, 2026 | 0.0339% | 0.0001% | 0.2021% | [Open](benchmarks/flop/v1/ev_loss.png) | [Open](benchmarks/flop/v1/ev_loss_breakdown.png) |
 
-<img src="benchmarks/flop/ev_loss_breakdown_comparison.png" alt="Flop EV Loss Breakdown Comparison (v1 vs. v2)" width="680">
+### Turn
+
+| Release | Date | Mean EV Lost | Median | P95 | Plot | Breakdown |
+|---|---|---:|---:|---:|---|---|
+| [`v2`](benchmarks/turn/v2/) | Nov. 23rd, 2026 | 0.0211% | 0.0000% | 0.1144% | [Open](benchmarks/turn/v2/ev_loss.png) | [Open](benchmarks/turn/v2/ev_loss_breakdown.png) |
+| [`v1`](benchmarks/turn/v1/) | Nov. 14th, 2026 | 0.0577% | 0.0071% | 0.2763% | [Open](benchmarks/turn/v1/ev_loss.png) | [Open](benchmarks/turn/v1/ev_loss_breakdown.png) |
+
+### River
+
+| Release | Date | Mean EV Lost | Median | P95 | Plot | Breakdown |
+|---|---|---:|---:|---:|---|---|
+| [`v2`](benchmarks/river/v2/) | Nov. 18th, 2026 | 0.0198% | 0.0000% | 0.1076% | [Open](benchmarks/river/v2/ev_loss.png) | [Open](benchmarks/river/v2/ev_loss_breakdown.png) |
+| [`v1`](benchmarks/river/v1/) | Nov. 14th, 2026 | 0.0259% | 0.0000% | 0.1542% | [Open](benchmarks/river/v1/ev_loss.png) | [Open](benchmarks/river/v1/ev_loss_breakdown.png) |
+
+Per-street EV loss distributions across all 500 spots show `v2` shifting errors tightly toward `0.00%` of pot compared to `v1`:
+
+![Flop EV Loss Comparison (v1 vs. v2)](benchmarks/flop/ev_loss_comparison.png)
+
+![Turn EV Loss Comparison (v1 vs. v2)](benchmarks/turn/ev_loss_comparison.png)
+
+![River EV Loss Comparison (v1 vs. v2)](benchmarks/river/ev_loss_comparison.png)
 
 ## Reproducibility
 
