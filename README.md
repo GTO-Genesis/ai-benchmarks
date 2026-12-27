@@ -21,6 +21,10 @@ The same exact CFR engine verified against PioSOLVER in [`solver-engine-ai/verif
 
 See [`bet-sizing-ai/`](bet-sizing-ai/) for Flop, Turn, and River plots, methodology, per-release tables, and verification scripts.
 
+## Try It Yourself & External Checks
+
+You can run a free custom `QsTs7h` flop solve at [gtogenesis.com/try-ai-solver](https://gtogenesis.com/try-ai-solver). All spot definitions, per-spot results, strategy archives, and PioSOLVER verification scripts in this repository are published so anyone can verify the numbers independently. We welcome third-party reproductions and critical findings via [GitHub issues](https://github.com/GTO-Genesis/ai-benchmarks/issues) or pull requests.
+
 ## License
 
 This repository uses two licenses, split by file type.

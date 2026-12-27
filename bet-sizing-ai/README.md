@@ -67,6 +67,10 @@ python verification/scripts/verify_spot.py --pio "C:\PioSOLVER\PioSOLVER3-pro.ex
 python verification/scripts/verify_multisize.py --pio "C:\PioSOLVER\PioSOLVER3-pro.exe" --spots flop_001 turn_041 river_001
 ```
 
+## Limitations and Scope
+
+The main release tables above measure **single-size selection EV loss** against the exact-CFR optimal single size from each spot's legal candidate menu, not the EV gap to an unconstrained multi-size tree. [`verification/`](verification/) separately bounds the baseline EV cost of simplifying from a 5-size GTO tree (`[33%, 50%, 75%, 100%, all-in]`) to a single size across 745 matched clean-menu spots (excluding 5 deep-stack flop spots that were too large to solve multi-size). Full flop strategy exploitability (Nash Distance) is benchmarked separately in [`solver-engine-ai/`](../solver-engine-ai/).
+
 ## Repository Layout
 
 - [`methodology/README.md`](methodology/README.md): Metric definition, 1,500-spot sampling rules, panel and menu design, continuation trees, and external-solver verification guide.
