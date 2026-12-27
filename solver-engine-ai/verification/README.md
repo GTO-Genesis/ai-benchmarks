@@ -28,8 +28,8 @@ Every point compares the node-locked flop exploitability (`(ref_ev - locked_ev) 
 ## Run Any Solve Yourself
 
 Use the MIT-licensed scripts in [`scripts/`](scripts/) (zero external Python dependencies):
-- [`verify_reference.py`](scripts/verify_reference.py) — reproduces an exact reference solve in PioSOLVER (or exports the raw `.upi` setup script via `--export-upi`).
-- [`verify_nash_distance.py`](scripts/verify_nash_distance.py) — node-locks our published flop strategies in PioSOLVER and computes OOP & IP Nash Distance (or exports the raw `.upi` scripts via `--export-upi`).
+- [`verify_reference.py`](scripts/verify_reference.py): reproduces an exact reference solve in PioSOLVER (or exports the raw `.upi` setup script via `--export-upi`).
+- [`verify_nash_distance.py`](scripts/verify_nash_distance.py): node-locks our published flop strategies in PioSOLVER and computes OOP & IP Nash Distance (or exports the raw `.upi` scripts via `--export-upi`).
 
 ## Hardware Disclosure
 
