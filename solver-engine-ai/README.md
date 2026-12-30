@@ -24,9 +24,9 @@ To verify that our internal exact CFR referee agrees with an independent commerc
 
 ![Nash Distance Parity: GTO Genesis CFR vs. PioSOLVER 3 Pro CFR](verification/pio_nd_parity.png)
 
-- **EV Parity (`Ref` + locked solves; 66 reference solves and 66 locked spots × 3 releases, 264 OOP + 264 IP EV points):** OOP `R² = 1.000000` (`MAE = 0.0028%` pot), IP `R² = 1.000000` (`MAE = 0.0041%` pot).
-- **Nash Distance Parity (`v1`/`v1.1`/`v2`; 198 OOP + 198 IP exploitability checks):** OOP `R² = 0.998702` (`MAE = 0.0030%` pot), IP `R² = 0.998579` (`MAE = 0.0038%` pot).
-- Full per-spot table ([`pio_verification_results.csv`](verification/pio_verification_results.csv)) and hardware disclosure: [`verification/`](verification/) *(more spots will be added as they finish solving)*.
+- **EV Parity (`Ref` + locked solves; 213 reference solves and 100 locked spots × 3 releases, 513 OOP + 513 IP EV points):** OOP `R² = 1.000000` (`MAE = 0.0030%` pot), IP `R² = 1.000000` (`MAE = 0.0036%` pot).
+- **Nash Distance Parity (`v1`/`v1.1`/`v2`; 300 OOP + 300 IP exploitability checks):** OOP `R² = 0.998408` (`MAE = 0.0031%` pot), IP `R² = 0.998086` (`MAE = 0.0038%` pot).
+- Full per-spot table ([`pio_verification_results.csv`](verification/pio_verification_results.csv)) and hardware disclosure: [`verification/`](verification/).
 - **Run any solve yourself** with zero external Python dependencies using [`verification/scripts/`](verification/scripts/):
 
 ```bash

@@ -2,7 +2,7 @@
 
 This folder verifies that **GTO Genesis CFR** (the exact CFR referee used to grade all 1,000 spots in [`benchmarks/`](../benchmarks/)) matches **PioSOLVER 3 Pro (`v3.12.2.1`)** on both unconstrained reference EVs and node-locked flop exploitability (Nash Distance). Every PioSOLVER solve reconstructs the exact board, pot, stack, rake (including flop-fold raking), starting ranges, and full flop/turn/river betting tree from [`methodology/spots.json`](../methodology/spots.json) (auto-scaled to integer chips `< 65535`), solved to `<= 0.02%` dEV (`1,500`-step cap with `v4` floor plateau stop) for reference solves and `<= 0.05%` dEV (`1,200`-step cap, `set_isomorphism 0 0`) for node-locked solves.
 
-Currently includes **66** reference solves and **66** locked spots × 3 releases (**462** PioSOLVER solves total; full per-solve data in [`pio_verification_results.csv`](pio_verification_results.csv)); more spots will be added as they finish solving.
+Includes **213** reference solves and **100** locked spots × 3 releases (**813** PioSOLVER solves total; full per-solve data in [`pio_verification_results.csv`](pio_verification_results.csv)).
 
 ## 1. EV Parity (OOP & IP)
 
@@ -20,10 +20,10 @@ Every point compares the node-locked flop exploitability (`(ref_ev - locked_ev) 
 
 | Check | Side | Points | R² (vs y = x) | Mean Bias (% pot) | MAE (% pot) | Max Abs Diff (% pot) |
 |---|---|---:|---:|---:|---:|---:|
-| EV Parity (`Ref` + locked) | OOP | 264 | 1.000000 | -0.0001% | 0.0028% | 0.0260% |
-| EV Parity (`Ref` + locked) | IP | 264 | 1.000000 | -0.0002% | 0.0041% | 0.0520% |
-| Nash Distance (`v1`/`v1.1`/`v2`) | OOP | 198 | 0.998702 | -0.0004% | 0.0030% | 0.0264% |
-| Nash Distance (`v1`/`v1.1`/`v2`) | IP | 198 | 0.998579 | +0.0000% | 0.0038% | 0.0274% |
+| EV Parity (`Ref` + locked) | OOP | 513 | 1.000000 | +0.0001% | 0.0030% | 0.0347% |
+| EV Parity (`Ref` + locked) | IP | 513 | 1.000000 | -0.0010% | 0.0036% | 0.0520% |
+| Nash Distance (`v1`/`v1.1`/`v2`) | OOP | 300 | 0.998408 | -0.0002% | 0.0031% | 0.0320% |
+| Nash Distance (`v1`/`v1.1`/`v2`) | IP | 300 | 0.998086 | +0.0005% | 0.0038% | 0.0383% |
 
 ## Run Any Solve Yourself
 
